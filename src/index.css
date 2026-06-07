@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+    font-family: "Noto Kufi Arabic", sans-serif;
+    font-weight: 350;
+    font-style: normal;
+}
+
+
+a.active {
+    color: #11b421;
+}
+
